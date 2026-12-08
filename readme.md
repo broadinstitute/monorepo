@@ -8,11 +8,11 @@ Monorepo of the Carpenter-Singh Lab, hosting many of the tools and methods we de
 - [jump\_compound\_annotator](https://github.com/broadinstitute/monorepo/tree/main/libs/jump_compound_annotator): Collect compound names and relationships from multiple online databases using their APIs or web requests.
 - [jump\_portrait](https://github.com/broadinstitute/monorepo/tree/main/libs/jump_portrait): Fetch JUMP images from CellPainting&rsquo;s AWS servers. It also contains some utilities to explore file names.
 - [jump\_rr](https://github.com/broadinstitute/monorepo/tree/main/libs/jump_rr): Generate browsable databases of perturbation similarities and morphological feature rankings to be explored and queried on a browser.
-- [trommel](https://github.com/broadinstitute/monorepo/tree/main/libs/trommel): Data-cleaning functions and pipelines to improve the signal of morphological profiles.
 - [jump\_smiles](https://github.com/broadinstitute/monorepo/main/libs/smiles): Standardiser of (Chemical) SMILES.
 
 ### Tools outside the monorepo
 
+- [trommel](https://github.com/afermg/trommel): Reference-aware processing and portable transformations for morphological profiles.
 -   [copairs](https://github.com/broadinstitute/2023_12_JUMP_data_only_vignettes/tree/master): Find pairs and compute metrics between them.
 - [cp\_measure](https://github.com/afermg/cp_measurements): Extract CellProfiler features directly from Python.
 
